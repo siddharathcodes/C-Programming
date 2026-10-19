@@ -12,5 +12,6 @@ int main(){
 
    printf("%dTTHO %dTHO %dHUN %dTEN %d", TTHO, THO, HUN, TEN, ONE);
 
+return 0;
 
 }
